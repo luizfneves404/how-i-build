@@ -1,5 +1,15 @@
 # Games
 
+Right now I prefer things that are agent inspectable and which don't use bespoke files and formats, or which heavily depend on a vendor editor to work well.
+I like the idea of these:
+- React-three-fiber + any other TypeScript stuff to make a game, like R3Rapier for physics
+  - Tested a lot. works, but probably not for production games
+- Phaser on TypeScript
+  - Need to test. seems better for production games
+- Godot (surprisingly follows my values above)
+  - The best of these for production games
+
+
 ## “I want to make a 2D browser game”
 - Phaser 4 (TypeScript)
 - Use PixiJS only if you want rendering, not a full game framework.

@@ -14,7 +14,7 @@
 
 # Testing
  `playwright` if you need end-to-end tests. Add when the project isn't throwaway.
-
+`vitest`. also has browser mode for component testing that is more reliable than jsdom.
 
 # CI/CD
 
@@ -52,3 +52,5 @@ Add **pre-commit** when:
 Add **just** when:
 - You have project commands (to run, build, dev, etc) that are kinda complex. Probably true for a project that's not throwaway
 Serves as living documentation for the "terminal" part of the project. When you come back to the project months later, you immediately know the quirks of running it.
+
+Need to test, is promising: `mise`

@@ -1,16 +1,18 @@
 ONLY ADD WHAT'S NECESSARY. FOLLOW RULE 1 HERE TOO.
+
 # Python
+
 ## Libraries
 
 - FastAPI
 - pytest
-- Pydantic-settings    (env config)
+- Pydantic-settings (env config)
 - SQLAlchemy + Alembic (if any DB — see Data Layer)
-- arq                  (if any background jobs)
-- httpx                (if calling external APIs)
-- logfire              (observability)
-- polars               (Data processing, better than pandas)
-- pytorch           (ML, probably the best one)
+- arq (if any background jobs)
+- httpx (if calling external APIs)
+- logfire (observability)
+- polars (Data processing, better than pandas)
+- pytorch (ML, probably the best one)
 
 ## dev tooling
 
@@ -18,13 +20,14 @@ ONLY ADD WHAT'S NECESSARY. FOLLOW RULE 1 HERE TOO.
 - uv
 - ty
 
-
 # TypeScript
 
 ## Libraries
 
+- vite-plus, better than vite below.
+
 - Vite
-    - pnpm create vite. Choose React with Tanstack Router preset. Select to add: Compiler, shadcn and anything else you may want.
+  - pnpm create vite. Choose React with Tanstack Router preset. Select to add: Compiler, shadcn and anything else you may want.
 
 - Hono
 - React
@@ -41,11 +44,12 @@ ONLY ADD WHAT'S NECESSARY. FOLLOW RULE 1 HERE TOO.
 - Capacitor.js (for mobile app with web code)
 - Ionic framework (when using capacitor)
 - Socket.io with WebTransport (if you need real time communication)
+- knip
 
 ## dev tooling
-- Biome
-- pnpm (look out for bun when ecosystem gets mature enough)
 
+- Biome (or oxlint + prettier? Biome doesnt have React Compiler rules)
+- pnpm (look out for bun when ecosystem gets mature enough)
 
 # Rust
 

@@ -51,7 +51,7 @@ Look out for Remix v3 and Tanstack Start (when it gets to v1)
 
 - Vite exports to PWA (with plugin). If this is enough, go for it! Easier than native apps or react native.
 - You can also deploy the web app to app stores using Capacitor.
-  - If you do this, keep in mind you won't be able to use the server features (like routes and server functions) of a full stack meta framework, so perhaps favor a decoupled frontend.
+  - If you do this, keep in mind you won't be able to use the server features (like routes and server functions) of a full stack meta framework, so perhaps favor a decoupled frontend. Note: you can do this with only one Cloudflare Worker project (no Pages) if you use Worker static assets for the frontend.
   - use ionic framework instead of shadcn/Tanstack Router if you want to optimize for the mobile experience, but keep React
 
 - If you need true apps, think about React Native (probably with Expo) vs native languages
@@ -68,13 +68,16 @@ Streamlit
 - Other PaaS if hit limitations
 
 SPA -> CDN
+
 - Cloudflare Pages
 
 Meta framework
+
 - Cloudflare Workers
 - Vercel
 - Netlify
 - Self-host via VPS + dokploy if above gets expensive
 
 Mobile app
+
 - codemagic? (CI/CD for mobile apps)
