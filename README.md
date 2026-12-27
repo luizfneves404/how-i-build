@@ -4,13 +4,13 @@ Opinionated decision guides for technology choices. Each doc should have the bel
 
 # Guides
 
-- [Frontend](./Frontend.md) - also deals with streamlit (which blurs backend/frontend) and meta frameworks, which contain server-side code
-- [Backend](./Backend.md) - strictly backend
+- Web apps: the `starting-a-web-app` skill, not this repo
+- [Interfaces](./Frontend.md) - CLIs, Streamlit, native mobile and desktop
+- [Backend](./Backend.md) - Python services and where to host them
 - [Programming Language and dev Guide](./LanguageAndDev.md) - language and dev tooling
 - [Language agnostic dev tooling](./Tooling.md) — editors, linters, formatters, package managers, CI/CD, containers, IaC
 - [Data Layer](./DataLayer.md) — databases, ORMs, caching, file storage, search
-- [Auth](./Auth.md) — authentication and identity management
-- [AI](./AI.md)
+- [AI](./AI_TOOLS.md)
 - [Others](./Others.md)
 
 # Software architecture and tech choice principles
