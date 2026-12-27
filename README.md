@@ -1,6 +1,6 @@
 # How I Build
 
-Opinionated decision guides for technology choices. Each doc should have the below principles as guide. The principles will be the true reasons for making the choices in the specific guides, you only need to connect the choice to the principles. 
+Opinionated decision guides for technology choices. Each doc should have the below principles as guide. The principles will be the true reasons for making the choices in the specific guides, you only need to connect the choice to the principles.
 
 # Guides
 
@@ -52,7 +52,7 @@ Local dev setup and tests setup as similar as possible to prod.
 ## 4. Keep the codebase integrated
 
 Monorepo mindset. favor full-stack commits/developers, tight integration and business rules instead of technical boundaries (like frontend vs backend). Decreases integration problems and speeds up iteration. This rule also applies at a lower level, for example, inside the backend, divide first by business modules (like a users folder, messages folder, etc) and then, internally, by technical boundaries (ideally abstract away the technical details that are common to the business modules).  
-BUGS LOVE BOUNDARIES. THEY HIDE THERE AND FEAST. that ties into the need for end to end type safety. Also, make sure to validate the entire production pipeline as early as possible: build and truly deploy a blank UI with CI/CD, basic test setup and all the necessary steps, then after that just iterate on business logic. 
+BUGS LOVE BOUNDARIES. THEY HIDE THERE AND FEAST. that ties into the need for end to end type safety. Also, make sure to validate the entire production pipeline as early as possible in the project's lifetime: after starting the project, build and truly deploy a blank UI with CI/CD, basic test setup and all the necessary steps, then after that just iterate on business logic.
 
 ## 5. If you need infrastructure above simple, define it as code
 
@@ -61,3 +61,11 @@ You probably don't need more infrastructure (Rule 1). If you do, use the best Ia
 ## 6. Prefer flat-cost infrastructure once usage grows
 
 A $10/month VPS handles significant traffic. BaaS platforms charge per read/write/compute-millisecond — cheap at zero users, painful at 100k.
+
+## 7. Continually make the agentic engineering loop faster and more trustworthy
+
+In the AI era, you want you agents to ship fast and ship well. Work at the earliest layer that works, so you can trust your agents more:
+
+1. codebase. make it impossible/really hard to do it the bad way. if you have bad patterns scattered around, agents will copy them.
+2. static analysis (lint/compiler/tests/ci). prohibit the bad way deterministically
+3. rules/docs that automated review will check. catch the violation.
